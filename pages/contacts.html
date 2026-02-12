@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Контакты | Cringe Site</title>
+    <link rel="stylesheet" href="../styles/reset.css" />
+    <link rel="stylesheet" href="../styles/style.css" />
+  </head>
+  <body>
+    <nav class="menu">
+      <ul class="menu__list">
+        <li class="menu__item">
+          <a href="../index.html" class="menu__link">Главная</a>
+        </li>
+        <li class="menu__item">
+          <a href="gallery.html" class="menu__link">Галерея</a>
+        </li>
+        <li class="menu__item">
+          <a href="contacts.html" class="menu__link menu__link_active"
+            >Контакты</a
+          >
+        </li>
+      </ul>
+    </nav>
+    <main class="main">
+      <h1 class="main__title">Cringe Site</h1>
+      <section class="contacts">
+        <h2 class="contacts__title">Контакты</h2>
+        <ul class="contacts__list">
+          <li class="contacts__item">Email: cringe@example.com</li>
+          <li class="contacts__item">Телефон: +7 (999) 123-45-67</li>
+          <li class="contacts__item">Telegram: @cringe_site</li>
+        </ul>
+        <form class="contacts__form" id="contact-form">
+          <label class="contacts__label" for="name">Имя</label>
+          <input
+            class="contacts__input"
+            type="text"
+            id="name"
+            name="name"
+            required
+          />
+          <label class="contacts__label" for="email">Email</label>
+          <input
+            class="contacts__input"
+            type="email"
+            id="email"
+            name="email"
+            required
+          />
+          <label class="contacts__label" for="message">Сообщение</label>
+          <textarea
+            class="contacts__textarea"
+            id="message"
+            name="message"
+            required
+          ></textarea>
+          <button class="contacts__button" type="submit">Отправить</button>
+        </form>
+      </section>
+    </main>
+    <footer class="footer">
+      <p class="footer__text">helloworld(print)</p>
+    </footer>
+    <script type="module" src="../js/contacts.js"></script>
+  </body>
+</html>

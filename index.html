@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Главная | Cringe Site</title>
+    <link rel="stylesheet" href="styles/reset.css" />
+    <link rel="stylesheet" href="styles/style.css" />
+  </head>
+  <body>
+    <nav class="menu">
+      <ul class="menu__list">
+        <li class="menu__item">
+          <a href="index.html" class="menu__link menu__link_active">Главная</a>
+        </li>
+        <li class="menu__item">
+          <a href="pages/gallery.html" class="menu__link">Галерея</a>
+        </li>
+        <li class="menu__item">
+          <a href="pages/contacts.html" class="menu__link">Контакты</a>
+        </li>
+      </ul>
+    </nav>
+    <main class="main">
+      <h1 class="main__title">Cringe Site</h1>
+      <section class="main__section">
+        <h2 class="main__subtitle">О сайте</h2>
+        <p class="main__description">
+          Добро пожаловать на сайт с мемами! Здесь собраны самые смешные и
+          узнаваемые картинки. Выбирайте топ-5 мемов на главной или смотрите
+          полную галерею.
+        </p>
+      </section>
+      <div class="main__container">
+        <h2 class="main__subtitle">Топ-5 мемов</h2>
+        <ol class="main__list" id="memes-list"></ol>
+      </div>
+    </main>
+    <footer class="footer">
+      <p class="footer__text">helloworld(print)</p>
+    </footer>
+    <script type="module" src="js/script.js"></script>
+  </body>
+</html>
